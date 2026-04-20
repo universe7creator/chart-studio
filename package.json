@@ -1,0 +1,12 @@
+{
+  "name": "chart-studio",
+  "version": "1.0.0",
+  "description": "Beautiful charts and graphs builder for developers",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
